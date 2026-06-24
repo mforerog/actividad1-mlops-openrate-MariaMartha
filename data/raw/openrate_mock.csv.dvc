@@ -1,0 +1,5 @@
+outs:
+- md5: 81a6e69ae134ea2f9987bcb63ab9dc36
+  size: 57422
+  hash: md5
+  path: openrate_mock.csv
