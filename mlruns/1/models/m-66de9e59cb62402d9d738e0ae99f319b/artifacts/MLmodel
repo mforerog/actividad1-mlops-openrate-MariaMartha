@@ -1,0 +1,23 @@
+artifact_path: file:D:/MAESTRIA/DocumentosMLOPS/actividad1-mlops-openrate-MariaMartha/mlruns/1/models/m-66de9e59cb62402d9d738e0ae99f319b/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.14.0
+model_id: m-66de9e59cb62402d9d738e0ae99f319b
+model_size_bytes: 12411
+model_uuid: m-66de9e59cb62402d9d738e0ae99f319b
+prompts: null
+run_id: 20cc86de61b2408b9c35ad7cbd82900d
+utc_time_created: '2026-06-25 02:28:56.763386'
